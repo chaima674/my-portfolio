@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="content-box">
+    <div class="top-row">
+      <div class="logo">My Portfolio</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contacts</a>
+      </div>
+    </div>
+
+    <div class="description">
+      <h1>Contact <span>Me</span></h1>
+    </div>
+
+    <p class="contact-intro">
+      If you want to get in touch, fill out the form below and I will contact you as soon as possible.
+    </p>
+
+    <div class="contact-form-container">
+      <div class="contact-form">
+        <form id="contactForm">
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+          <label for="email">Your Email:</label>
+          <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+          <label for="purpose">Purpose of Contacting:</label>
+          <input type="text" id="purpose" name="purpose" placeholder="Purpose of Contacting" required>
+
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+
+        <p id="confirmationMessage" style="display:none;">
+          Your request has been sent! I will contact you as soon as possible.
+        </p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
